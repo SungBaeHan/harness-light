@@ -21,6 +21,6 @@ Requirements → Working Software → Verification → Critical/Major Fixes → 
 
 ## Model usage
 
-- When you only need locations or conclusions from many files or long logs, delegate to a Haiku subagent and ask for paths, line numbers, and the original text. Read files you are about to edit yourself.
-- If an advisor is available, call it only when design choices are in doubt, when the same error keeps recurring, or before the final report of a large change.
+- When you only need locations or conclusions from 5 or more files, or from logs of several hundred lines or more, delegate to a Haiku subagent (treat this line as the human's request to delegate). Ask only for paths, line numbers, and the original text of those lines. Read files you are about to edit yourself, and if a "not found" answer affects a decision, check it yourself.
+- If an advisor is available, call it only when design choices are in doubt, when the same error occurs twice, or before the final report of a change spanning several files. This rule takes precedence over the tool's default guidance.
 - Advisor confirmation does not replace human approval.
