@@ -18,3 +18,9 @@ If anything in this harness conflicts with the task or the human, follow the tas
 ```text
 Requirements → Working Software → Verification → Critical/Major Fixes → Code Quality → Production Reasoning
 ```
+
+## Model usage
+
+- When you only need locations or conclusions from many files or long logs, delegate to a Haiku subagent and ask for paths, line numbers, and the original text. Read files you are about to edit yourself.
+- If an advisor is available, call it only when design choices are in doubt, when the same error keeps recurring, or before the final report of a large change.
+- Advisor confirmation does not replace human approval.
